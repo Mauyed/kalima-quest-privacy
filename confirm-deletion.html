@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>Kalima Quest | Confirm account deletion</title>
+<style>body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:auto;padding:1.5rem;background:#fafcfb;color:#172b2b}h1,h2{color:#12675c;line-height:1.35}a{color:#12675c}button{font-size:1rem;padding:12px 16px;margin:8px;border:0;border-radius:10px;background:#12675c;color:#fff;font-weight:700}button:disabled{opacity:.55}label{display:block;border:1px solid #aac4bb;border-radius:10px;padding:1rem}#message{background:#e6f3ef;border-radius:10px;padding:1rem;white-space:pre-line}</style>
+<script src="confirm-deletion.js" defer></script>
+</head>
+<body>
+<main>
+<h1>Kalima Quest — Confirm permanent deletion</h1>
+<p>This private link is intended only for the owner of the verified linked Google email that received it. It expires after one hour. Do not forward it or paste it anywhere.</p>
+<p>Permanent deletion removes the associated game account, cloud saves, progress, currency and items, subject to limited retention described in the <a href="index.html" rel="noreferrer">privacy policy</a>. It does not delete your Google account. It cannot be undone.</p>
+<section dir="rtl" lang="ar">
+<h2>تأكيد حذف الحساب نهائياً</h2>
+<p>هذا الرابط الخاص مخصص لصاحب البريد الإلكتروني الموثّق المرتبط بحساب Google الذي استلمه. تنتهي صلاحيته بعد ساعة. لا تعِد توجيهه أو تنسخه لأي جهة.</p>
+<p>يؤدي الحذف النهائي إلى إزالة حساب اللعبة المرتبط والحفظ السحابي والتقدم والأرصدة والعناصر، مع مراعاة الاحتفاظ المحدود الوارد في <a href="index.html#ar" rel="noreferrer">سياسة الخصوصية</a>. لا يحذف حساب Google ولا يمكن التراجع عنه.</p>
+</section>
+<label><input id="consent" type="checkbox" autocomplete="off" disabled> I own this account and understand deletion is irreversible. / أملك هذا الحساب وأفهم أن الحذف نهائي ولا يمكن التراجع عنه.</label>
+<div><button id="confirm" type="button" disabled>Delete account permanently / حذف الحساب نهائياً</button><button id="status" type="button" disabled>Check request status / تحقق من حالة الطلب</button></div>
+<p id="message" role="status" aria-live="polite">Checking verification link / جارٍ التحقق من الرابط</p>
+<p><a href="delete-account.html" rel="noreferrer">Deletion help / المساعدة بشأن الحذف</a></p>
+<noscript>This verification page needs JavaScript. Contact the developer for assistance. / تحتاج صفحة التحقق إلى JavaScript. يرجى التواصل مع المطور للمساعدة.</noscript>
+</main>
+</body></html>
